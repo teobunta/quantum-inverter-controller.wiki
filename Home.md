@@ -19,7 +19,7 @@ It enables smart energy strategies like:
 - `requirements.txt`: Python libraries
 
 ## Supported Inverters
-- Deye (12kW LV)
+- Deye LV and HV inverters
 - Sinexcel PCS (100kW+)
 - Others via config
 
